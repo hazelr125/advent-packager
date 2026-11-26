@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Advent" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#D9534F</item>
+        <item name="android:statusBarColor">#D9534F</item>
+    </style>
+</resources>

@@ -1,0 +1,1 @@
+Make a 12 or 24 day Advent calendar with letters, photos, vouchers and riddles, share it as a small .advent file, and open calendars sent to you. No account, no internet, no tracking.
