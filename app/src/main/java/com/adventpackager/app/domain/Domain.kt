@@ -69,7 +69,7 @@ object UnlockEvaluator {
 }
 
 object AnswerHasher {
-    fun normalize(s: String) = s.trim().lowercase(Locale.ROOT).replace(Regex("\\\\s+"), " ")
+    fun normalize(s: String) = s.trim().lowercase(Locale.ROOT).replace(Regex("\\s+"), " ")
     fun hash(salt: String, answer: String): String =
         MessageDigest.getInstance("SHA-256").digest("$salt:${normalize(answer)}".toByteArray())
             .joinToString("") { "%02x".format(it) }
